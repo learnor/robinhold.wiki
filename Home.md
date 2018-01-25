@@ -4,9 +4,9 @@ Welcome to the robinhold wiki!
 
 [Robinhold Heroku]()(this link doesn't work yet :p)
 
++ [Component Hierarchy](component-hierarchy)
 + [MVP list](mvp-list)
-+ [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Schema](schema)
 + [Wireframes](wireframes)
