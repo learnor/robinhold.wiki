@@ -1,4 +1,4 @@
-# React Component Hierachy
+# React Component Hierarchy
 
-## Functional Hierachy
+## Functional Component Hierarchy
 
