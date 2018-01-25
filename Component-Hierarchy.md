@@ -13,3 +13,6 @@
   - Components
     - `SessionButtionContainer` + `SessionButton`
       - State:`session`
+
+Note: All other components are rendered inside of MainPage
+
