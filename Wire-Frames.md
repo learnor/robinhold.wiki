@@ -1,6 +1,3 @@
-Wire Frames
-===
-
 ## Home Page
 ![](https://github.com/learnor/robinhold/blob/master/wire_frames/HomePage.png)
 
