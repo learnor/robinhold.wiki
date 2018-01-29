@@ -18,12 +18,14 @@
   - Components
     - `SessionButtionContainer` + `SessionButton`
       - State:`session`
-## Session and User Form
+## Session
   - Login
-    - SessionFormContainer + SessionForm
+    - `SessionFormContainer` + `SessionForm`
+      - `/#/login`
   - Signup
     - UserFormContainer + UserForm
- 
+      - `/#/signup`
+  - State: errors.login
 ## Home Page
   - Main Content
     - Chart + ChartContainer
