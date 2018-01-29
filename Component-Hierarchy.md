@@ -25,7 +25,11 @@
     - UserFormContainer + UserForm
  
 ## Home Page
-
+  - Main Content
+    - Chart + ChartContainer
+  - Side Bar
+    - StockIndexContainer + StockIndex
+    - WatchListIndexContainer + WatchListIndex
 ## Account Page
 
 - PortfolioContainer 
