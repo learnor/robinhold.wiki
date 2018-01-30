@@ -42,16 +42,16 @@
     - Components:
       - `Chart`
     - State: `session`
-  - PortfolioContainer 
+  - ~PortfolioContainer~
 
-  - AccountFormContainer
+  - ~AccountFormContainer~
 
 ## Trade Page
   - `MainContent`
     - Components:
       - `ChartContainer`+`Chart`
       - `CompanyInfoContainer`+`CompanyInfo`
-  - `SideBar`
+  - ~`SideBar`~
 
 Note: All other components are rendered inside of `MainPage`
 
