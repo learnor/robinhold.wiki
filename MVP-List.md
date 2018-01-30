@@ -6,9 +6,9 @@
  - Adequate styling
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
-### 5. Trade Page 
- - User can check individual stock 
- - Users can buy and sell shares (and it should update their balance on their account page)
+### 5. Search Bar 
+ - User can search companies/stocks by typing in partials/symbols in search bar
+ - User can jump to company page by clicking on the result
  - Adequate styling
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
@@ -18,7 +18,8 @@
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
 ### 7. Company Page(Trade Page) 
- - Users can view company pages. Users can also follow companies and add them to their watchlist.
+ - Users can view company pages(which show the stock price history in chart). Users can also follow companies and add them to their watchlist.
+ - Users can buy and sell shares (and it should update their balance on their account page)
  - Adequate styling
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
