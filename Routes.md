@@ -7,4 +7,9 @@
   - `POST /api/users` - sign up
  ### `session` ###
   - `POST /api/session` - log in
-  - `DELETE /api/session` -log out
+  - `DELETE /api/session` - log out
+ ### `companies` ###
+  - `GET /api/companies/:id` - returns company
+  - `GET /api/companies/` - returns all compnaies
+ ### `stocks` ###
+## Frontend Routes
