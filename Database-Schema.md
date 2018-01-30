@@ -9,6 +9,9 @@ user
 | `password_digest` | string        | not null                 | 
 | `session_token`   | string        | not null, indexed, unique|
 | `image_url`       | string        |                          |
+| `phone_number`    | string        |                          |
+| `portfolio_value` | string        | not null                 | 
+| `cash_value`      | string        | not null                 | 
 | `created_at`      | datetime      | not null                 |
 | `updated_at`      | datetime      | not null                 |
 
