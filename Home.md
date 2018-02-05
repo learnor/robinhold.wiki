@@ -2,7 +2,7 @@ Welcome to the robinhold wiki!
 
 # robinhold proposal
 
-[Robinhold Heroku]()(this link doesn't work yet :p)
+[Robinhold Heroku](http://robinhold.herokuapp.com)
 
 + [Component Hierarchy](component-hierarchy)
 + [MVP list](mvp-list)
