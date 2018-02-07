@@ -8,5 +8,5 @@ Welcome to the robinhold wiki!
 + [MVP list](mvp-list)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Schema](Database Schema)
++ [Schema](database-schema)
 + [Wireframes](wireframes)
